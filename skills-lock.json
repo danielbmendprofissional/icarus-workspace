@@ -1,0 +1,796 @@
+{
+  "version": 2,
+  "skills": {
+    "agent-supply-chain-audit": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/agent-supply-chain-audit/SKILL.md",
+      "computedHash": "3ca0c033693f50777c4ff369522e9bf103afb5c2f2c79a99b41097525f3ef5fd"
+    },
+    "agents-md": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/agents-md/SKILL.md",
+      "computedHash": "bdbf286bbd18b88533f295852e98aabf5577593b74c623a669d4f9985db7e226"
+    },
+    "ai-risk-management": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/ai-risk-management/SKILL.md",
+      "computedHash": "bf39f8bf028684e336e373cf2e217294bd563de3dff1f86923d603ce79cd3f3e"
+    },
+    "angular-developer": {
+      "source": "angular/skills",
+      "commit": "8be7db32d66e643c5e8e2a871dedd44435df6b7a",
+      "sourceType": "github",
+      "skillPath": "angular-developer/SKILL.md",
+      "computedHash": "05d5488f770874f6f12e6d365611a6eae449f29481a52cd8a89929e448426c54"
+    },
+    "angular-new-app": {
+      "source": "angular/skills",
+      "commit": "8be7db32d66e643c5e8e2a871dedd44435df6b7a",
+      "sourceType": "github",
+      "skillPath": "angular-new-app/SKILL.md",
+      "computedHash": "0be79572cc707eaf995feb4f3d767594765656edc5deda33b9afa5c7bb177d00"
+    },
+    "api-audit": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/api-audit/SKILL.md",
+      "computedHash": "1ce7aaf1ef0102cd343e182c7746feaeb4317e9398a135396074ce954d57cc32"
+    },
+    "ask-matt": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/ask-matt/SKILL.md",
+      "computedHash": "7ff2383b40fe9d8f3e753d267d964fb2b44d120a948fd2a57c3b26ddfc318370"
+    },
+    "blog-writing-guide": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/blog-writing-guide/SKILL.md",
+      "computedHash": "4c43315124124847eda7ecb53727a64200cf1976259bc0f021042990de62fd1e"
+    },
+    "brand-guidelines": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/brand-guidelines/SKILL.md",
+      "computedHash": "aec858eed7ab40444dd066d9c325d2c7b0d13d1ab92c9e104a20b1ff0fb8cfa3"
+    },
+    "breach-patterns": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/breach-patterns/SKILL.md",
+      "computedHash": "96d3e6ad0102b39dc7c7b6380328571d65794e3cbf13bbda57a3fdc44d3b57c6"
+    },
+    "browse-local-sentry": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/browse-local-sentry/SKILL.md",
+      "computedHash": "fce62594a1f755f4b858196a9626d77b7eb42183b5d1e9eb152b96881079c153"
+    },
+    "business-logic-testing": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/business-logic-testing/SKILL.md",
+      "computedHash": "2a41c00a8cf3277fb66f0008e538327e68699d43b68962ad6fd1579622291e50"
+    },
+    "chief-of-staff": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/in-progress/chief-of-staff/SKILL.md",
+      "computedHash": "a429ec90dfd59d2fc00d1d6ebae34a315068856b5b4b64a9e2f6a1c9c86e7e0f"
+    },
+    "cicd-security": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/cicd-security/SKILL.md",
+      "computedHash": "ff97e2ca66e759ffcb2493ce9618654cdee3ad4d9622ad7dde8b16a53d1a55a9"
+    },
+    "claude-handoff": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/in-progress/claude-handoff/SKILL.md",
+      "computedHash": "e903af941877ac195671a1eff550ba42266f5f5a4028ebeae4cd1fec82b88dd4"
+    },
+    "claude-settings-audit": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/claude-settings-audit/SKILL.md",
+      "computedHash": "d2935913a564409c5a2daf5eee1724a20160bb2f5ec4625776d0a1d94700188c"
+    },
+    "cloud-audit": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/cloud-audit/SKILL.md",
+      "computedHash": "b97b7c74c6cd1959e6e8395878fb1711b10e155edc8fe229f4ac18843cfe3bdf"
+    },
+    "code-review": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/code-review/SKILL.md",
+      "computedHash": "ce86b40a3d1648a0018b712f0c70704e6c2316b2a9b9e915ab116916a31273dc"
+    },
+    "code-simplifier": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/code-simplifier/SKILL.md",
+      "computedHash": "5d7c3f26d04fda382c378cbf1447037ef53a3ef929dd4e09d72005861d8e6a59"
+    },
+    "codebase-design": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/codebase-design/SKILL.md",
+      "computedHash": "d40f025dc1b0f2020663260f38f2bcb8d6ed3523afb11e5fda624b01238677e8"
+    },
+    "commit": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/commit/SKILL.md",
+      "computedHash": "e4c49f7803cbaaab777c68815650f6459b8208d99c67e0981c9844ea043d3ab6"
+    },
+    "container-audit": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/container-audit/SKILL.md",
+      "computedHash": "adb5dd5a3bf044a70d52fbc2e73844efac01ca6d7882331f2d50ddb79d095283"
+    },
+    "control-audit": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/control-audit/SKILL.md",
+      "computedHash": "21a5124d77601b6fb2465c58a1b43c525bc0dca937c0b1146f0d3f33fa9aa365"
+    },
+    "create-branch": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/create-branch/SKILL.md",
+      "computedHash": "f09a7d1ff47304d306622fe661f69748d8e3cd26be95644080127d7dd4891506"
+    },
+    "crypto-audit": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/crypto-audit/SKILL.md",
+      "computedHash": "47069ecc7ef4e7ac89bcb7e352b62d93ca47759e5a6e7bb4bb0a5560d85d0810"
+    },
+    "csf-mapping": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/csf-mapping/SKILL.md",
+      "computedHash": "671a5c6a12563bc86e7492e98aa16843fe17b0ab4d4ed011753b53f6f276ef4a"
+    },
+    "dependency-audit": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/dependency-audit/SKILL.md",
+      "computedHash": "a49b4d85e010becc80174467206b040cd1f29dacded75568d4ed2529dc33815e"
+    },
+    "diagnosing-bugs": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/diagnosing-bugs/SKILL.md",
+      "computedHash": "87c78ae966e591f9ceb177789cc5cc9de69277cd26679ffd36ca5300f430d513"
+    },
+    "disk-forensics": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/disk-forensics/SKILL.md",
+      "computedHash": "55f5e2f6f94cdca0138e1b14d2cbb9af5a549db12cd2e6addbf561845852a954"
+    },
+    "django-access-review": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/django-access-review/SKILL.md",
+      "computedHash": "b705c11bf2cb4a55be0a7e04f130c29e1afaca022b5b6a505d11f42f90169430"
+    },
+    "django-perf-review": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/django-perf-review/SKILL.md",
+      "computedHash": "f71e0ba8e019a450264a7d680ffe6b89d23400ca5c2662b65083d41abfaa513e"
+    },
+    "doc-coauthoring": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/doc-coauthoring/SKILL.md",
+      "computedHash": "7db5219c38778e8ac68c760834bbc03bdf067131c95d6e2dfbfbdea4dfaaeb23"
+    },
+    "document-api-endpoint": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/document-api-endpoint/SKILL.md",
+      "computedHash": "2b038c68169331647e60e482d7d2ed5cd612cf8d7951d1f2563510a62466316e"
+    },
+    "domain-modeling": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/domain-modeling/SKILL.md",
+      "computedHash": "7d4453f798d7785c945972abe0871493caf884fa3ee82725cc71e783de6176ea"
+    },
+    "find-bugs": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/find-bugs/SKILL.md",
+      "computedHash": "bc847a0fed89a1855a12ad20fc5046f455fadd9951d2ac6ec440e053db71ba52"
+    },
+    "finding-triage": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/finding-triage/SKILL.md",
+      "computedHash": "6a9f85fddbe48cc00f29a639d6eee62fca3045512366031fc58c1b738ba6f350"
+    },
+    "fuzzing-harness": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/fuzzing-harness/SKILL.md",
+      "computedHash": "6fca2dd5886baefc32da83b8fde372b93f242c8d4ddaa62f8c33256f393cc42d"
+    },
+    "gh-review-requests": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/gh-review-requests/SKILL.md",
+      "computedHash": "e195bfdfdc402fb5c22957941daa2882b3ec329f21184b13326c3284451d0001"
+    },
+    "gha-security-review": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/gha-security-review/SKILL.md",
+      "computedHash": "55217a9dbdeea8e6b0a697452f17c8a061cb3a4a6afb419752e229230b9bae99"
+    },
+    "git-guardrails-claude-code": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/misc/git-guardrails-claude-code/SKILL.md",
+      "computedHash": "7aa92e9d469c6cd0b24ed8accb2e4be681c44c1524d71604c06b4055b7b56482"
+    },
+    "grill-me": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
+      "computedHash": "ab1acb9fbd9eaee03da254abb8a8de228d1e7a07475fe959da4a5eefa34ea4b9"
+    },
+    "grill-with-docs": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/grill-with-docs/SKILL.md",
+      "computedHash": "02e258f41d210f9b2e7cce9faf62b3c59e8fcebe5d2736369c3cd07d471324f8"
+    },
+    "grilling": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "computedHash": "485451958784497cd4c4dbea13cb5bbb579da58fac0d0e45f3bcb310fab68ac7"
+    },
+    "handoff": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/handoff/SKILL.md",
+      "computedHash": "f60a2c3688379b7a306b3a7b8dd4120eab39da44c74fa2cb62d6424935f04aa7"
+    },
+    "hipaa-audit": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/hipaa-audit/SKILL.md",
+      "computedHash": "c02561518b832a53c6c5b7b37b5bdc2517846a1e76278e2820b93a459f7125cd"
+    },
+    "iam-audit": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/iam-audit/SKILL.md",
+      "computedHash": "2d04b4e2d0fe4aa5bb062f217e24c865ffbf39a2a57315dbff8869a07184e937"
+    },
+    "implement": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/implement/SKILL.md",
+      "computedHash": "560465496ad0669329993bfdd0604e5c93b5c2446309a76f486040010b063908"
+    },
+    "implement-spec": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/implement-spec/SKILL.md",
+      "computedHash": "c3474ef320861d793e8b30d41fbdd2cb0ceaa1081bb5c81b7f26c455eb776573"
+    },
+    "improve-codebase-architecture": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
+      "computedHash": "f0820b18426a7d9a6c823a890988ba0ac70bf0fd596d30d7ef07c88558728c23"
+    },
+    "incident-triage": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/incident-triage/SKILL.md",
+      "computedHash": "6b76f6b9820c716696f0a22086937f3f06648bbc52fe2a5c8baa95b83103fdd3"
+    },
+    "iterate-pr": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/iterate-pr/SKILL.md",
+      "computedHash": "219e0c88ad43d0c65ed02f9bfcbe7c5703105642ad56febec374372a22dca954"
+    },
+    "log-watch": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/log-watch/SKILL.md",
+      "computedHash": "bbb9fa621d4d49d0a188c36c309ef2099cd29d12609614277a38c4f881331005"
+    },
+    "loop-me": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/in-progress/loop-me/SKILL.md",
+      "computedHash": "5dac8f9919f3e1a528a4f1f00db07c81c3e6092e706376d81c697d16422ab163"
+    },
+    "malware-triage": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/malware-triage/SKILL.md",
+      "computedHash": "172239dd8d8b46923c989834b99b5d223121ae2f195e6c034f3114695f8b4a38"
+    },
+    "migrate-to-shoehorn": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/misc/migrate-to-shoehorn/SKILL.md",
+      "computedHash": "a63549df6d5b5c6595029f8c504ccf31a12f01312f03db70da4b45cb10ba5ca8"
+    },
+    "mobile-audit": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/mobile-audit/SKILL.md",
+      "computedHash": "bf4adb137458383746d9ae42966a0befcd8f3c80878d140c214b36976c1c5fba"
+    },
+    "native-code-review": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/native-code-review/SKILL.md",
+      "computedHash": "2b8eda5ecafe3966be5ee79e86ae016d9f5f42ae8d8a675e53e2af6f4cc910bf"
+    },
+    "osint-recon": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/osint-recon/SKILL.md",
+      "computedHash": "367997cda61c3d2faed373c359a5cec784e1b7ab18c4ebb417fe3a5dab0b60de"
+    },
+    "owasp-audit": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/owasp-audit/SKILL.md",
+      "computedHash": "e41eca5cff6d5351f7ce43ee13810bdf01003387a4dc26de3634271c43bab3cf"
+    },
+    "patch-sweep": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/patch-sweep/SKILL.md",
+      "computedHash": "3bb309b346b04c988ad186e712e2c5f2e48c48fee3479e32b4dbc73e04748d9e"
+    },
+    "pci-audit": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/pci-audit/SKILL.md",
+      "computedHash": "4cbd62efa93c244abc873580e666b79beafe7eb404946de62cf2bc88cb7b84d9"
+    },
+    "personal-opsec": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/personal-opsec/SKILL.md",
+      "computedHash": "e8b250f5677b841041d9b8dcf5e7622961288c9413894e665b9348b861210feb"
+    },
+    "pr": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/pr/SKILL.md",
+      "computedHash": "a66195583d0f9323004cdd4da169f93449071f29023671f3e31a916e740f6861"
+    },
+    "pr-link-issue": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/pr-link-issue/SKILL.md",
+      "computedHash": "9edb414dbd42fd4801c4b6c083b2153a81a70c05b3713f4d21bbb0757df52da0"
+    },
+    "pr-screenshots": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/pr-screenshots/SKILL.md",
+      "computedHash": "9528fac31adba24da1ec4340f5e075ce86498b3857af4de3a059ca91debfe593"
+    },
+    "pr-writer": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/pr-writer/SKILL.md",
+      "computedHash": "458e8554dc4c6f43360b48873b3fc67bb103848aa5d3f86e64e275df5f336ae7"
+    },
+    "presentation-creator": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/presentation-creator/SKILL.md",
+      "computedHash": "691db80e1fb68f0c52caace7c691615fc7fc2c47e5d12e5eae256e364ba718f1"
+    },
+    "privacy-engineering": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/privacy-engineering/SKILL.md",
+      "computedHash": "aaffa06e0e068b0dea24379121f3521cedd0fc758ef56b96dc8651057a81ce31"
+    },
+    "prompt-injection": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/prompt-injection/SKILL.md",
+      "computedHash": "65de21c0ae5f1d6934393ba666fa143af30ab0c568201e9472f8e97c92ec2062"
+    },
+    "prompt-optimizer": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/prompt-optimizer/SKILL.md",
+      "computedHash": "34f63bb0591d1a1f70a210c72f035f6c1601282322fe87a3dc75a45d0d0b719f"
+    },
+    "prototype": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/prototype/SKILL.md",
+      "computedHash": "1e3ba2202a5b77b8aa50bc4447432331d6e42590e53ec0935689662cfed199ca"
+    },
+    "recon": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/recon/SKILL.md",
+      "computedHash": "bf30aa991980d5e2b8f13df37242b2267adcd56b36121b2a6dc2696a5f622628"
+    },
+    "red-team-engagement": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/red-team-engagement/SKILL.md",
+      "computedHash": "939ec3e1cab4f402516250881b64c4441d730b693b6df8f7b682a0d2740a2f32"
+    },
+    "research": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/research/SKILL.md",
+      "computedHash": "7662666af51f8b1672ed7d88360d4b82656da21bb7b11c49e956eeb3036b85d5"
+    },
+    "retro": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/retro/SKILL.md",
+      "computedHash": "e260aefb7b75b3548a3ee9883afbf8808e521f2e86feec92399617894f83b7c2"
+    },
+    "scaffold-exercises": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/misc/scaffold-exercises/SKILL.md",
+      "computedHash": "019bbcc250992c776244aa1c818aed4015364f65bb9d1dbfd3bef9bae196b065"
+    },
+    "scanner-pipeline": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/scanner-pipeline/SKILL.md",
+      "computedHash": "db8e3023bc3b42bb6912c879a2940e44d1d7f3ca2c742063b11f730f95381e9a"
+    },
+    "secret-serialization": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/secret-serialization/SKILL.md",
+      "computedHash": "8862e4e7bde727a10c047bddbe2fd79d81ef98cfb1009aec89f3bd16d8595e22"
+    },
+    "secrets-audit": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/secrets-audit/SKILL.md",
+      "computedHash": "c5653798ad35ef286a6a5f968398603a04ad4259657628ea345f06cab32760c8"
+    },
+    "security-comms": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/security-comms/SKILL.md",
+      "computedHash": "aeaefbd3562c20c26e1b081c3cd5b629887aba426f43fcc47db984eba69b3b4d"
+    },
+    "security-model": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/security-model/SKILL.md",
+      "computedHash": "33896a1b7da53ed3ab5b17ef829ff215220c80a32bef805a6cf54be0e0303eec"
+    },
+    "security-review": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/security-review/SKILL.md",
+      "computedHash": "4af8c6b37142b46cbbca40d5f5e6c505699b8785486a7306faf1b79dcce7ff47"
+    },
+    "security-start": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/security-start/SKILL.md",
+      "computedHash": "3495467d8448474841d65f60bb391320e2bab9f3adce5ecf926d2bfbdd71ff93"
+    },
+    "setup-matt-pocock-skills": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "computedHash": "9659e7025d4cf1c0a0b40ddff32ed4b8debb87a4b20d7a52ff89c506a638df69"
+    },
+    "setup-pre-commit": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/misc/setup-pre-commit/SKILL.md",
+      "computedHash": "98523a8db5977c41a095834df8697123bb845ff6ddbb9500733b161f11441a37"
+    },
+    "setup-ts-deep-modules": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
+      "computedHash": "8a3136caaea8fa439521917a624496769eba40cf8c59f62b4113a0dc916288a3"
+    },
+    "siem-detection": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/siem-detection/SKILL.md",
+      "computedHash": "7b57ce18bae4ece45b054c6137ac8415ef31705cc8c20e03ddb4c2f7b8427f4b"
+    },
+    "skill-scanner": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/skill-scanner/SKILL.md",
+      "computedHash": "1f84dfbf0dbde783c525e64d5e7d8a1639add6790f3da62bd4390f0137f66135"
+    },
+    "skill-writer": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/skill-writer/SKILL.md",
+      "computedHash": "2e510c33713ff7dc23122dc6dbe45f46dd53e58cfc4b90322aef6e76bc371281"
+    },
+    "soc-operations": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/soc-operations/SKILL.md",
+      "computedHash": "a23a77c2f8ca83e1269872df73e67c957773643d79766a555e026dec67801938"
+    },
+    "software-factory": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/in-progress/software-factory/SKILL.md",
+      "computedHash": "2b1ea5b8cd7d5c122f1503c71326a231791908d4f0aa107f1cec57bb6255e118"
+    },
+    "sred-project-organizer": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/sred-project-organizer/SKILL.md",
+      "computedHash": "0df3b4c739d9310ac84f1abef3ead7b7f65b293a740cd9de35f1eb6922c97e72"
+    },
+    "sred-work-summary": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/sred-work-summary/SKILL.md",
+      "computedHash": "b1f46206d16778bdbe6cc35e7d5b541677a9504a8a823e308e9b962143d33a01"
+    },
+    "tdd": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/tdd/SKILL.md",
+      "computedHash": "e3e0f78ff1c2d52ffefa0378baa1e80e129d359288cf9a56f4e59afcd2aac86c"
+    },
+    "teach": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/teach/SKILL.md",
+      "computedHash": "31bb3eed09dd2787e290e933def99fbf7d65044a29119c224af47c01404ab228"
+    },
+    "threat-hunting": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/threat-hunting/SKILL.md",
+      "computedHash": "560ec6768d73f47e2525d581fd507e286336f9ce59ead3a08254d52593ab8156"
+    },
+    "threat-modeling": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/threat-modeling/SKILL.md",
+      "computedHash": "2af8d6897a1bd4ec10658a5cdfc771a3e0599db79f4c81d38b119b1a41bc7b61"
+    },
+    "to-questionnaire": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/to-questionnaire/SKILL.md",
+      "computedHash": "0bcb2b31a45a3d176daa07c16d6532ee7819b802de081090c3fa856702767b13"
+    },
+    "to-spec": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/to-spec/SKILL.md",
+      "computedHash": "eb934b5eda9523c7853a2741544bd4721ee1bea471f5a04f8397827f67bdbdda"
+    },
+    "to-tickets": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/to-tickets/SKILL.md",
+      "computedHash": "be8bbacaa75f05ab8ca5fb62df61dce00b46b336088ffcc5eb29545b6e6f0768"
+    },
+    "triage": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/triage/SKILL.md",
+      "computedHash": "4342a07c9ebe0696713ec93a883c46e56503a587a34d824fabab5ca61e3bdfbb"
+    },
+    "triage-frontend-issues": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/triage-frontend-issues/SKILL.md",
+      "computedHash": "6103c6177989c663ca4af8b961ace8eeb73dbb25551e4a01387105b826d68aff"
+    },
+    "typing-exclusion-worker": {
+      "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "sourceType": "github",
+      "skillPath": "skills/typing-exclusion-worker/SKILL.md",
+      "computedHash": "54d172900253c5346462f86a5ba59d42c66875c5429be79ba8dc7740ff9dd013"
+    },
+    "variant-analysis": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/variant-analysis/SKILL.md",
+      "computedHash": "d2fca1f5b95d7a3a37503078cd6ea8acdd29d4364058bfaf4b352caa9f90b2c7"
+    },
+    "vuln-research": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/vuln-research/SKILL.md",
+      "computedHash": "1986a10548bb0e41602414fa04766b6f0df113731e38a216a807be7ea9032c6f"
+    },
+    "wait-what": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/wait-what/SKILL.md",
+      "computedHash": "70c9bf9f5a84b6849760f9492f569d5aa12307a0310323fde5f583144730c26c"
+    },
+    "wayfinder": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/wayfinder/SKILL.md",
+      "computedHash": "bd82983c105881f6cb0c15e5d029c0d5fca756939b69eebe94e49003069a276f"
+    },
+    "web-pentest": {
+      "source": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "sourceType": "github",
+      "skillPath": "skills/web-pentest/SKILL.md",
+      "computedHash": "310e5b3a2378d95ddb2209193abb75d314757766a7733eb69dc6a2be27cf1500"
+    },
+    "wizard": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/wizard/SKILL.md",
+      "computedHash": "806f7f7461824054ffaf3344e1e56e5e8a42344e22bdf8d22c6a8117eb9b1c38"
+    },
+    "writing-beats": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/in-progress/writing-beats/SKILL.md",
+      "computedHash": "5af3ce4383f995c76a4780b3d3029af8e9c69aa1a44d57a6c8bc13a820836b8a"
+    },
+    "writing-for-agents": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
+      "computedHash": "e79a2476b2417b228922453478d9505a6b9af19f3a412e560728ce62ed3555ca"
+    },
+    "writing-fragments": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/in-progress/writing-fragments/SKILL.md",
+      "computedHash": "00d286876c139f3f764e5021923f632c785dba1eb2fd7afdd9f44854a12772d2"
+    },
+    "writing-shape": {
+      "source": "mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "sourceType": "github",
+      "skillPath": "skills/in-progress/writing-shape/SKILL.md",
+      "computedHash": "7e06f4ca8a96c83b5b9a540c0279e998ba449e74586c77d44f9b8183c1bd8ef8"
+    }
+  }
+}

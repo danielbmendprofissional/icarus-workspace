@@ -1,0 +1,25 @@
+# =================================================================
+# = .gitlab-ci.yml do <projeto>-frontend — copiar pra raiz do repositório
+# =================================================================
+# Também copiar template-ci/examples/angular/nginx/ pra nginx/ do repositório.
+# Variáveis: template-ci/README.md e template-ci/examples/angular.
+include:
+  - project: orchestration-ai/ai-pipeline/template-ci
+    file: /ci-template.yml
+    ref: v3.0.0
+
+variables:
+  APP_TECHNOLOGY: angular
+  ANGULAR_DIST_PATH: ""        # ex: dist/meu-front/browser
+  ANGULAR_APP_NAME: web
+  TEST_COMMAND: ""             # ex: test:ci (sem watch)
+  HEALTH_PATH: /healthz
+  REVIEW_GATE_ENABLED: "true"
+  # ESTEIRA_URL (obrigatória para publicar; fail-closed), PREVIEW_BUILD_COMMAND (build:preview), PREVIEW_KUBE_CONTEXT e
+  # PREVIEW_DOMAIN (preview estático): ver template-ci/README.md.
+  #   ESTEIRA_URL: ""
+  # Merge da MR na main fecha a mãe e as filhas da fatia no workspace (template-ci/README.md, "Fechar a fatia").
+  # GITLAB_TOKEN precisa enxergar todos os projetos abaixo: group access token (api, Developer).
+  FECHAR_FATIA_ENABLED: "false"       # "true" depois de preencher as duas linhas abaixo
+  WORKSPACE_PROJECT: ""        # ex: grupo/projeto-workspace
+  SLICE_REPOS: ""              # ex: "grupo/projeto-api grupo/projeto-frontend"
